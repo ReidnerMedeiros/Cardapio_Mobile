@@ -1,4 +1,3 @@
-// lib/data/menu_mock_data.dart
 import 'package:cardapio_mobile/domain/entities/product.dart';
 
 final List<Product> menuData = [

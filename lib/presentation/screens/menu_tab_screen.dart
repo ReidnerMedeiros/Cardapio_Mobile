@@ -1,5 +1,3 @@
-// lib/presentation/screens/menu_tab_screen.dart
-
 import 'package:flutter/material.dart';
 import 'package:cardapio_mobile/data/menu_mock_data.dart';
 import 'package:cardapio_mobile/domain/entities/product.dart';

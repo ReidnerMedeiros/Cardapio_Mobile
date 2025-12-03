@@ -1,5 +1,3 @@
-// lib/presentation/providers/cart_provider.dart
-
 import 'package:flutter/material.dart';
 import 'package:cardapio_mobile/domain/entities/product.dart';
 
@@ -33,7 +31,7 @@ class CartProvider extends ChangeNotifier {
     }
   }
 
-  // Remove todas as ocorrências de um produto específico (opcional, mas útil)
+  // Remove todas as ocorrências de um produto específico 
   void removeProduct(Product product) {
     _items.removeWhere((item) => item.id == product.id);
     notifyListeners();
@@ -50,7 +48,7 @@ class CartProvider extends ChangeNotifier {
   // Verifica se um produto já está no carrinho
   bool contains(Product product) => _items.any((item) => item.id == product.id);
 
-  // (Opcional) Quantidade de um produto específico no carrinho
+
   int quantityOf(Product product) =>
       _items.where((item) => item.id == product.id).length;
 }

@@ -1,5 +1,3 @@
-// lib/presentation/widgets/product_card.dart
-
 import 'package:flutter/material.dart';
 import 'package:cardapio_mobile/domain/entities/product.dart';
 
@@ -21,12 +19,12 @@ class ProductCard extends StatelessWidget {
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       child: InkWell(
         borderRadius: BorderRadius.circular(20),
-        onTap: () {}, // futuro: abrir detalhes
+        onTap: () {}, 
         child: Padding(
           padding: const EdgeInsets.all(14),
           child: Row(
             children: [
-              // FOTO DO LANCHE (com fallback pro emoji)
+              // FOTO DO LANCHE 
               Hero(
                 tag: 'product-${product.id}',
                 child: ClipRRect(
